@@ -5,9 +5,8 @@ Backend for the **JPMorgan Chase Advanced Software Engineering** virtual experie
 ## Tech stack
 - Java 17
 - Spring Boot 3.2.5
-- Apache Kafka
-- Spring Data JPA with an H2 database
 - Maven (wrapper included)
+- Kafka and Spring Data JPA, added as the tasks progress
 
 ## Project structure
 ```
